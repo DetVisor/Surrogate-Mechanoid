@@ -1,7 +1,0 @@
-F:\NibloeMods\Rimworld\1_Active\SurrogateMechanoid\1.7\Assemblies\SpecificWorkJobGiver.dll
-F:\NibloeMods\Rimworld\1_Active\SurrogateMechanoid\1.7\Source\obj\Release\SpecificWorkJobGiver.csproj.AssemblyReference.cache
-F:\NibloeMods\Rimworld\1_Active\SurrogateMechanoid\1.7\Source\obj\Release\SpecificWorkJobGiver.GeneratedMSBuildEditorConfig.editorconfig
-F:\NibloeMods\Rimworld\1_Active\SurrogateMechanoid\1.7\Source\obj\Release\SpecificWorkJobGiver.csproj.CoreCompileInputs.cache
-F:\NibloeMods\Rimworld\1_Active\SurrogateMechanoid\1.7\Source\obj\Release\SpecificWorkJobGiver.dll
-F:\NibloeMods\Rimworld\1_Active\SurrogateMechanoid\1.7\Source\obj\Release\refint\SpecificWorkJobGiver.dll
-F:\NibloeMods\Rimworld\1_Active\SurrogateMechanoid\1.7\Source\obj\Release\ref\SpecificWorkJobGiver.dll
