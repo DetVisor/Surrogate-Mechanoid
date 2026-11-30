@@ -1,1 +1,1 @@
-Fork of Surrogate-Mechanoid to bring it up to 1.6
+Surrogate Mechanoid updated to 1.7.
